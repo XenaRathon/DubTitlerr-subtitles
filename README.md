@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-11-21: **1304 episodes across 16 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2026-12-05: **1335 episodes across 17 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -42,6 +42,7 @@ Last updated 2026-11-21: **1304 episodes across 16 shows**, all unreviewed. Epis
 | Digimon Digital Monsters (1999) | 103 |
 | Sword Art Online (2012) | 98 |
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
+| Fullmetal Alchemist (2003) | 31 |
 | Trigun (1998) | 27 |
 | JUJUTSU KAISEN (2020) | 24 |
 | Chained Soldier (2024) | 14 |
