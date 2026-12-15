@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-12-05: **1354 episodes across 17 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2026-12-15: **1362 episodes across 18 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -53,6 +53,7 @@ Last updated 2026-12-05: **1354 episodes across 17 shows**, all unreviewed. Epis
 | I'm in Love With the Villainess (2023) | 12 |
 | MARRIAGETOXIN (2026) | 12 |
 | Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout (2022) | 11 |
+| One Piece (1999) | 8 |
 <!-- shows-table:end -->
 
 Show folders carry the show's TheTVDB id (for example `Trigun (1998) {tvdb-77680}`)
