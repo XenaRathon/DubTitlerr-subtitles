@@ -1,8 +1,8 @@
 # DubTitlerr subtitles
 
 English "dubtitles" — a transcript of the English dub audio, timed to picture — for
-anime episodes. The set started with [One Pace](https://onepace.net/) and now covers
-[14 shows](#whats-here). Produced by
+anime episodes. The set started with [One Pace](https://onepace.net/); the table below
+is the [current set](#whats-here), rebuilt with each update. Produced by
 [DubTitlerr](https://github.com/XenaRathon/DubTitlerr): Whisper transcription, glossary
 correction, and an LLM repair pass over low-confidence lines.
 
