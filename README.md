@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-12-15: **1362 episodes across 18 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2026-12-23: **1785 episodes across 35 shows**, all unreviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -41,20 +41,39 @@ Last updated 2026-12-15: **1362 episodes across 18 shows**, all unreviewed. Epis
 | JoJo's Bizarre Adventure (2012) | 197 |
 | Digimon Digital Monsters (1999) | 103 |
 | Sword Art Online (2012) | 98 |
+| Is It Wrong to Try to Pick Up Girls in a Dungeon (2015) | 77 |
 | Fullmetal Alchemist (2003) | 50 |
+| SPY x FAMILY (2022) | 45 |
+| The World God Only Knows (2010) | 40 |
+| Kaguya-sama Love Is War (2019) | 37 |
+| The Devil Is a Part-Timer! (2013) | 37 |
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
+| KonoSuba God's Blessing on This Wonderful World! (2016) | 33 |
 | Trigun (1998) | 27 |
+| Campfire Cooking in Another World with My Absurd Skill (2023) | 24 |
 | JUJUTSU KAISEN (2020) | 24 |
+| Delicious in Dungeon (2024) | 23 |
 | Chained Soldier (2024) | 14 |
+| Monster Musume Everyday Life with Monster Girls (2015) | 14 |
 | Chainsmoker Cat (2026) | 13 |
 | JoJo's Bizarre Adventure (1993) | 13 |
 | Akiba Maid War (2022) | 12 |
+| And You Thought There Is Never a Girl Online (2016) | 12 |
+| Chillin' in Another World With Level 2 Super Cheat Powers (2024) | 12 |
+| Hensuki Are you willing to fall in love with a pervert, as long as she's a cutie (2019) | 12 |
 | I Parry Everything (2024) | 12 |
 | I'm in Love With the Villainess (2023) | 12 |
+| Is It Wrong to Try to Pick Up Girls in a Dungeon On the Side Sword Oratoria (2017) | 12 |
+| KonoSuba An Explosion on This Wonderful World! (2023) | 12 |
+| Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout (2022) | 12 |
 | MARRIAGETOXIN (2026) | 12 |
-| Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout (2022) | 11 |
+| More than a Married Couple, but Not Lovers (2022) | 12 |
+| Yamada's First Time B Gata H Kei (2010) | 12 |
+| Combatants Will Be Dispatched! (2021) | 8 |
 | One Piece (1999) | 8 |
 <!-- shows-table:end -->
+
+Community-contributed episodes are included (unreviewed, like the rest); their `.ass` files are stored as `.ass.xz` — unpack one with `xz -dk "Episode.ass.xz"` or `xz -dc "Episode.ass.xz" > "Episode.ass"`.
 
 Show folders carry the show's TheTVDB id (for example `Trigun (1998) {tvdb-77680}`)
 except One Pace, which has none.
