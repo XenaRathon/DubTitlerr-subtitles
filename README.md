@@ -103,7 +103,7 @@ episode needs republishing, and you can ignore them.
 
 ```
 subtitles/<Show>/<Season>/<Episode>.srt   — dialogue, SubRip format
-subtitles/<Show>/<Season>/<Episode>.ass   — the same dialogue, Advanced SubStation Alpha
+subtitles/<Show>/<Season>/<Episode>.ass.xz — the same dialogue, Advanced SubStation Alpha, compressed with xz
 manifest/<Show>.json                      — one entry per episode: season, title, duration
 ```
 
@@ -118,6 +118,21 @@ content is the same either way.
 Episode filenames follow the same `Show - SxxExx - Title` convention as the manifest, so
 they line up directly with a matching video file (or an existing fansub `.ass`/`.srt`)
 that follows it.
+
+## Reading a compressed .ass file
+
+The `.ass` subtitle files are stored compressed as `.ass.xz` to keep the repository
+small. The `.srt` files stay readable as plain text. To get a readable `.ass`, decompress
+one before opening it in a player or muxing tool:
+
+```sh
+xz -dk "Episode.ass.xz"                    # writes Episode.ass, keeping the .xz
+xz -dc "Episode.ass.xz" > "Episode.ass"    # or write the decompressed file anywhere
+```
+
+The manifest records both files for each episode (`files.ass` and `files.srt`), with
+`files.ass.sha256` over the compressed `.ass.xz` and `files.ass.uncompressed_sha256`
+over the decompressed `.ass`.
 
 ## What this is not
 
