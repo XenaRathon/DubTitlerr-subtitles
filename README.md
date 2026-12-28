@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-12-28: **1785 episodes across 35 shows**, 1 of 1785 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2026-12-28: **1811 episodes across 36 shows**, 1 of 1811 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -50,6 +50,7 @@ Last updated 2026-12-28: **1785 episodes across 35 shows**, 1 of 1785 partially 
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
 | KonoSuba God's Blessing on This Wonderful World! (2016) | 33 |
 | Trigun (1998) | 27 |
+| Digimon Tamers (2001) | 26 |
 | Campfire Cooking in Another World with My Absurd Skill (2023) | 24 |
 | JUJUTSU KAISEN (2020) | 24 |
 | Delicious in Dungeon (2024) | 23 |
