@@ -1,6 +1,26 @@
 [
   {
     "show": "One Pace",
+    "season": "Season 35",
+    "episode_title": "One Pace - S35E50 - Army of One",
+    "duration_seconds": 1875.135,
+    "status": "partially_reviewed",
+    "sha256": "6b7b0a3cfa90dd308e5c9d03ed94e1e08dc507eb6f98561361e371ef50a05c5c",
+    "source": "1619021421:1798402610.3904397",
+    "files": {
+      "ass": {
+        "path": "subtitles/One Pace/Season 35/One Pace - S35E50 - Army of One.ass.xz",
+        "sha256": "6e502f9a5455305615143a99852b4f39a6ad306650bcdf4a0afc5c025eb6d5f9",
+        "uncompressed_sha256": "ab7adeb50cbee7fef11983d6962a372978800f48bff47ba0736e07ef34be1f84"
+      },
+      "srt": {
+        "path": "subtitles/One Pace/Season 35/One Pace - S35E50 - Army of One.srt",
+        "sha256": "82e579ae0079243f6450bda6a8458ceaa893450c5dfde267b2237004e2830cb3"
+      }
+    }
+  },
+  {
+    "show": "One Pace",
     "season": "Season 19",
     "episode_title": "One Pace - S19E02 - The Big Showdown on the Judiciary Island!!",
     "duration_seconds": 1255.467,
@@ -1076,26 +1096,6 @@
       "srt": {
         "path": "subtitles/One Pace/Season 35/One Pace - S35E49 - I Can't Imagine Losing.srt",
         "sha256": "02e3e573e1f9a79e82a38a1c02446aea7591bb36887f785dcfd3f013ab82cbef"
-      }
-    }
-  },
-  {
-    "show": "One Pace",
-    "season": "Season 35",
-    "episode_title": "One Pace - S35E50 - Army of One",
-    "duration_seconds": 1875.135,
-    "status": "unreviewed",
-    "sha256": "eab79c8bef820019272028b6294da8d48d9c8636bf1ca791883d76c6002896b0",
-    "source": "1619022128:1792243633.4760048",
-    "files": {
-      "ass": {
-        "path": "subtitles/One Pace/Season 35/One Pace - S35E50 - Army of One.ass.xz",
-        "sha256": "9a232d79bf60d9ddb36516432433d422fd70fef1319ad8a846f8301f925639d9",
-        "uncompressed_sha256": "fb4e4ee878df23114c5c21d7ec5fb239931c8fcc8c335c70a88c87e20841738c"
-      },
-      "srt": {
-        "path": "subtitles/One Pace/Season 35/One Pace - S35E50 - Army of One.srt",
-        "sha256": "f969ed74082f44428e59bbdd8c1f3f852f3a05b4e459f407f5fe89516c7c5dec"
       }
     }
   },
