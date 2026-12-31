@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-12-28: **1811 episodes across 36 shows**, 1 of 1811 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -42,7 +42,9 @@ Last updated 2026-12-28: **1811 episodes across 36 shows**, 1 of 1811 partially 
 | Digimon Digital Monsters (1999) | 103 |
 | Sword Art Online (2012) | 98 |
 | Is It Wrong to Try to Pick Up Girls in a Dungeon (2015) | 77 |
-| Fullmetal Alchemist (2003) | 50 |
+| Fullmetal Alchemist (2003) | 60 |
+| Digimon Tamers (2001) | 52 |
+| Attack on Titan (2013) | 50 |
 | SPY x FAMILY (2022) | 45 |
 | The World God Only Knows (2010) | 40 |
 | Kaguya-sama Love Is War (2019) | 37 |
@@ -50,16 +52,18 @@ Last updated 2026-12-28: **1811 episodes across 36 shows**, 1 of 1811 partially 
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
 | KonoSuba God's Blessing on This Wonderful World! (2016) | 33 |
 | Trigun (1998) | 27 |
-| Digimon Tamers (2001) | 26 |
 | Campfire Cooking in Another World with My Absurd Skill (2023) | 24 |
 | JUJUTSU KAISEN (2020) | 24 |
 | Delicious in Dungeon (2024) | 23 |
+| One Piece (1999) | 18 |
 | Chained Soldier (2024) | 14 |
 | Monster Musume Everyday Life with Monster Girls (2015) | 14 |
 | Chainsmoker Cat (2026) | 13 |
 | JoJo's Bizarre Adventure (1993) | 13 |
+| Lazarus (2025) | 13 |
 | Akiba Maid War (2022) | 12 |
 | And You Thought There Is Never a Girl Online (2016) | 12 |
+| Chainsaw Man (2022) | 12 |
 | Chillin' in Another World With Level 2 Super Cheat Powers (2024) | 12 |
 | Hensuki Are you willing to fall in love with a pervert, as long as she's a cutie (2019) | 12 |
 | I Parry Everything (2024) | 12 |
@@ -69,9 +73,13 @@ Last updated 2026-12-28: **1811 episodes across 36 shows**, 1 of 1811 partially 
 | Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout (2022) | 12 |
 | MARRIAGETOXIN (2026) | 12 |
 | More than a Married Couple, but Not Lovers (2022) | 12 |
+| My Status as an Assassin Obviously Exceeds the Hero's (2025) | 12 |
 | Yamada's First Time B Gata H Kei (2010) | 12 |
+| #I'm Looking for Zombie (2026) | 10 |
 | Combatants Will Be Dispatched! (2021) | 8 |
-| One Piece (1999) | 8 |
+| Cowboy Bebop (1998) | 6 |
+| Arcane (2021) | 1 |
+| BEASTARS (2019) | 1 |
 <!-- shows-table:end -->
 
 Community-contributed episodes are included (unreviewed, like the rest); their `.ass` files are stored as `.ass.xz` — unpack one with `xz -dk "Episode.ass.xz"` or `xz -dc "Episode.ass.xz" > "Episode.ass"`.

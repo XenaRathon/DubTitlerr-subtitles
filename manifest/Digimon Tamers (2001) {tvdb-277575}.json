@@ -1,6 +1,342 @@
 [
   {
     "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 00",
+    "episode_title": "Digimon Tamers (2001) - S00E02 - Digimon Tamers Runaway Locomon",
+    "duration_seconds": 1832.831,
+    "status": "unreviewed",
+    "sha256": "0ab08deee043f46a9e53b0c6a16dba3bdc8895b5b2d7da8432d5ba50f3105156",
+    "source": "1767974816:1798435405.7074351",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 00/Digimon Tamers (2001) - S00E02 - Digimon Tamers Runaway Locomon.ass.xz",
+        "sha256": "5d7cf9f21e857244297496284c075c7f137a92042fc9298ed24a00f8afabaa28",
+        "uncompressed_sha256": "4a34c358a8fd5c66092968b6978e1c616fb13dc6331f9128d18ef94860800b15"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 00/Digimon Tamers (2001) - S00E02 - Digimon Tamers Runaway Locomon.srt",
+        "sha256": "e40979ad00c0726f1b20c3ada377bfc49284443a045cb529441a675f42e805fb"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 00/Digimon Tamers (2001) - S00E02 - Digimon Tamers Runaway Locomon.review.json",
+      "sha256": "2f7ebe36d54ad3dba01a3d2a1d7b19c6c40f6a327bef1dab577f7df734cc2c5b"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E01 - 001 - Guilmon Comes Alive",
+    "duration_seconds": 1262.763,
+    "status": "unreviewed",
+    "sha256": "6ed67118b94cbe9d424edb470654d3532763ca9f98941b0f0be026bddad6454a",
+    "source": "242909802:1798436683.8656926",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E01 - 001 - Guilmon Comes Alive.ass.xz",
+        "sha256": "5b9d5b2245aca28e4e617a5ada79f7afaf5a376fea16f899deac5d3b6382bf16",
+        "uncompressed_sha256": "75b754af8aecb8a40186cf78ee701ce41e6cb018be45abb7bead281f801ed4d7"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E01 - 001 - Guilmon Comes Alive.srt",
+        "sha256": "57b72aa99a3e8948c1cb5036779608add512da677afb861fbfa66ed0786d6c78"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E01 - 001 - Guilmon Comes Alive.review.json",
+      "sha256": "1852d0866c2f51ee7f961efdea79e9e31ff56e29004bcb64c8a4fe8ad707e543"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E02 - 002 - Digimon Digimon Everywhere",
+    "duration_seconds": 1251.752,
+    "status": "unreviewed",
+    "sha256": "539d3775b480ca081b256a2aad2ae614b8b701cde1251387583028f2cc85fb14",
+    "source": "196490856:1798436869.250539",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E02 - 002 - Digimon Digimon Everywhere.ass.xz",
+        "sha256": "8c6a400fdc23fafece8334e36e9195e09a44d4b281cf020772e24a3015a108b0",
+        "uncompressed_sha256": "ee2d33307ca40218356c1ec6a38e9bbb4d8e4e5142309d2155bf0ee5763de759"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E02 - 002 - Digimon Digimon Everywhere.srt",
+        "sha256": "732c4542edaa59b9877b57e1acfbc5d4b14c00a1db6b65bebee21e2e77368a01"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E02 - 002 - Digimon Digimon Everywhere.review.json",
+      "sha256": "c8f3440f845e1ff67db12e81644122c8cc58ebf079a644fb1559a68454ec1af9"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E03 - 003 - To Fight or Not to Fight",
+    "duration_seconds": 1208.876,
+    "status": "unreviewed",
+    "sha256": "575439e552912fc3b6ef530610913fcb3fc8ba26fd9e8173e1b61b8c04fefdf0",
+    "source": "203453684:1798437005.9882205",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E03 - 003 - To Fight or Not to Fight.ass.xz",
+        "sha256": "3a81cb0ed57396a6c3b6ca14f8d17da829861680dc9c2216ae5040aff4df7441",
+        "uncompressed_sha256": "d719afeaad228acff434ba4b77b44cb5585d4362dabcb7bc06f4fab42c972300"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E03 - 003 - To Fight or Not to Fight.srt",
+        "sha256": "193dbe1cd1299d0c8c81b0dc523695163ed0bcc53d951cd3bebf299de0f4bbae"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E03 - 003 - To Fight or Not to Fight.review.json",
+      "sha256": "53202aac298c35ffa7b19f482d3cbc074ce36e691e2ad9efedb9b43ac4f7b993"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E04 - 004 - It Came From the Other Side",
+    "duration_seconds": 1210.628,
+    "status": "unreviewed",
+    "sha256": "77c86bb6f4c76fdf1d544c9bc22ccd2fe38e9f80b7566ab514703c88baa9e80b",
+    "source": "251145587:1798437134.3620436",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E04 - 004 - It Came From the Other Side.ass.xz",
+        "sha256": "6847c132f0dbd7716b22480deaa36c07e5ea0e936ab8659205c3f9d07762cc74",
+        "uncompressed_sha256": "b04dd1307615c219445f5530ca267bb7bf282352e23377289273e99c1cffc2a2"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E04 - 004 - It Came From the Other Side.srt",
+        "sha256": "f01fdfc62e792c443b79d5bb3be8eccbae52e84d824a5ac63ef6fa63780f0339"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E04 - 004 - It Came From the Other Side.review.json",
+      "sha256": "1f2001f1e8bd899144ba3362e1ffadedf90585be3595c1a36badfb53ab3ab48b"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E05 - 005 - Dream a Little Dream",
+    "duration_seconds": 1261.929,
+    "status": "unreviewed",
+    "sha256": "95d38d0988de9a58b3277eb920bc01f91971506bd93eddf987e47cff5d022efc",
+    "source": "229517451:1798437241.5682259",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E05 - 005 - Dream a Little Dream.ass.xz",
+        "sha256": "e979d49bbe1723bce9db0e1e1a7767efdaafcb4f5aab176c2b0846d5a9ff5d59",
+        "uncompressed_sha256": "b24f680d8b577d0dfc9fba29e1073ec8e6950cd8147cdca28c98905755880e6b"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E05 - 005 - Dream a Little Dream.srt",
+        "sha256": "6e98b94403729c34d53ba582480c6cdee900a0b7814352b8589185035b071194"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E05 - 005 - Dream a Little Dream.review.json",
+      "sha256": "74435c136c24748a4592c612cb01f813a9bd00e5cf6affeed49ad8bbd8fc9a60"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E06 - 006 - O Partner Where Art Thou",
+    "duration_seconds": 1272.94,
+    "status": "unreviewed",
+    "sha256": "af94bea5942c32e9a6619fa9ee36beb733c61f4b98bdd5cb48c166686ed5fb01",
+    "source": "229127375:1798437381.3938549",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E06 - 006 - O Partner Where Art Thou.ass.xz",
+        "sha256": "2a3a478fe8079959e54d18353ffa1c6ef92d791ecd17f73b92ea13e1bb9acea8",
+        "uncompressed_sha256": "2e5fb73089f9ef669ef1fa02c6def8405b07f6904f80f7330302fdd82577c31d"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E06 - 006 - O Partner Where Art Thou.srt",
+        "sha256": "bd3f3fff15cb8b8adb0b0ea287018610261c3a0e558c532a79c60ca2e272860b"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E06 - 006 - O Partner Where Art Thou.review.json",
+      "sha256": "d75acf56987e415765e6c774c0fee44044e399c34c04c02e9e3f2f983c5d97b9"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E07 - 007 - Now You See It Now You Don't",
+    "duration_seconds": 1272.773,
+    "status": "unreviewed",
+    "sha256": "49e8300febb62927fc78ea0897c34e85fd6b501b333fa3503ce1acae3f3ec4a1",
+    "source": "201500427:1798437496.8798964",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E07 - 007 - Now You See It Now You Don't.ass.xz",
+        "sha256": "3e946d01a38752fc130c7547182db4d6551401700ab8a33a321b78c91f93c723",
+        "uncompressed_sha256": "b73cc984395ca6cffd778af7ed742327a37bfd1740f04af336c2e6ffdc73c514"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E07 - 007 - Now You See It Now You Don't.srt",
+        "sha256": "978f1edcb6d9903d74aa7f30f27a012ae0108477ee035ce295085eb57a14281a"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E07 - 007 - Now You See It Now You Don't.review.json",
+      "sha256": "b78f20742b290e6697bd58b4724f01a4f789565f62ec82f391e06be9f03736e8"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E08 - 008 - A Question of Trust",
+    "duration_seconds": 1264.765,
+    "status": "unreviewed",
+    "sha256": "d1768392c31deed825bf7438aa9c7f2f4c3a2fcbf40218babbe14cd6599a101e",
+    "source": "242670608:1798437813.0945344",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E08 - 008 - A Question of Trust.ass.xz",
+        "sha256": "a8bb4abee41728316e14c41a285313cf2fda294146f3e40c6084e9f015b87736",
+        "uncompressed_sha256": "e28de08fdcf153c81e4d970cec4c529e3c14ef5bf809a3bcce375526799716f3"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E08 - 008 - A Question of Trust.srt",
+        "sha256": "10a20d844b56d492e24816b7af220b325e94b7d68544b6e0176c0a3ccef5e43e"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E08 - 008 - A Question of Trust.review.json",
+      "sha256": "03c1428da0ece6718bb0806b547f476907653140707ce431a321ce5ca6a21097"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E09 - 009 - Not as Seen on TV",
+    "duration_seconds": 1269.478,
+    "status": "unreviewed",
+    "sha256": "f1284a2506c2e37fb52b36c0183bf9cde4f3a657503eeffb87ca25abacf33192",
+    "source": "226021318:1798437943.9443178",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E09 - 009 - Not as Seen on TV.ass.xz",
+        "sha256": "758ddcdc2e8f42bb880bf0f08f0aabc6b306d4e1fc17e608966eb497af2979ca",
+        "uncompressed_sha256": "ddb4e2c2ad84651b3100f735d0a0e821bb558be8b275adc2c6f41bb261313e82"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E09 - 009 - Not as Seen on TV.srt",
+        "sha256": "f25a00c7edc77fb3c8e1dfa5a847657358ffe4a3e413b1719061c581dcda1857"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E09 - 009 - Not as Seen on TV.review.json",
+      "sha256": "1c76c657a1800df4494375f9ce9b962e504e267a728f84c8d4c2446d458f93b1"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E10 - 010 - The Icemon Cometh",
+    "duration_seconds": 1285.578,
+    "status": "unreviewed",
+    "sha256": "5ecdece9123e7689ce75c452ae90f06770007273867c3bd6ea00a0a52b24f8dc",
+    "source": "255367814:1798438713.8352895",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E10 - 010 - The Icemon Cometh.ass.xz",
+        "sha256": "fc5e11d3f737a975bbedb596296e9db92d7f069571b86338fb29e6834bad78bd",
+        "uncompressed_sha256": "adec1e4bc38269bb557bdc5c2fd842a9853416434bc5b6c988669cbffe45e3dc"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E10 - 010 - The Icemon Cometh.srt",
+        "sha256": "ef55e519fd47bff5f99fe99e17b94963c66a1a37f7071f8b535c496d657ca36a"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E10 - 010 - The Icemon Cometh.review.json",
+      "sha256": "9de7857cb22be6531871d8374c9c45ca7295b919eb306eb166e5572768699ab6"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E11 - 011 - Much Ado About Musyamon",
+    "duration_seconds": 1268.435,
+    "status": "unreviewed",
+    "sha256": "0f5c92cbc8fb90fd7932455e5a1786ae36aeb1b4425a6df6be9f90bbf39d56cc",
+    "source": "261306963:1798438865.792718",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E11 - 011 - Much Ado About Musyamon.ass.xz",
+        "sha256": "e38ede06611c95b6ce5739b9ef419604c9e4a1960c293dd4dc84cf5afb6070d5",
+        "uncompressed_sha256": "37b49c528179d3f33f296381b84c66e743f9caa786b117e26ad9d814814fd199"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E11 - 011 - Much Ado About Musyamon.srt",
+        "sha256": "dcd0227ffe28cb75cf55e3f8983af1d0d618decb97b636fe7ccf6fccaefa23fc"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E11 - 011 - Much Ado About Musyamon.review.json",
+      "sha256": "dad2c6b735c85cf5988b84153c79d36146381fc045d4694bd4cf14e86d1a9f7d"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E12 - 012 - Divided They Stand",
+    "duration_seconds": 1270.521,
+    "status": "unreviewed",
+    "sha256": "7ac1598b1d628e72990cfe8b46b6c81a1dc749b1df432a38a49f32aef87f287b",
+    "source": "230190727:1798439002.34641",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E12 - 012 - Divided They Stand.ass.xz",
+        "sha256": "0f128aafb4f59b5d313956405d10919b33d4ca7c7dddf084035508cb843a1f3a",
+        "uncompressed_sha256": "b093653c3703a3f54a7e8984232ffbbbabda42a2f52087617dce3921764fd617"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E12 - 012 - Divided They Stand.srt",
+        "sha256": "4f50f9ba9513873e52773c672fea746bd1ca8f5f687c32e79778d49f6a76f66f"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E12 - 012 - Divided They Stand.review.json",
+      "sha256": "460eaaf99e439ee0b9ca6c5a30545dd4791dd83709280c2dc1f9f259708f1aed"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E13 - 013 - Juggernaut",
+    "duration_seconds": 1262.721,
+    "status": "unreviewed",
+    "sha256": "7cf04af5b7562e93de76d051b1546bfb72dfbd136c2c5a152ed999ccab4ff5ab",
+    "source": "170122251:1798439121.2204022",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E13 - 013 - Juggernaut.ass.xz",
+        "sha256": "4b2af7682e68193448e131f695dd661c1e20dd8222aec1a9cf25e215df0c0e17",
+        "uncompressed_sha256": "b378f69ee9129752e93b5d41205e6749c849147856e3917d03ca4c5babb370a1"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E13 - 013 - Juggernaut.srt",
+        "sha256": "31522e9b9dc1aebe628fc0752f40af9ece54f3d885a6819f7fd6a8b91910f34f"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E13 - 013 - Juggernaut.review.json",
+      "sha256": "96608d6ec1ac84795bc8bc1ff82d5f134cc16fdcdecdf19f1ec18c52c79f0347"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
     "season": "Season 01",
     "episode_title": "Digimon Tamers (2001) - S01E14 - 014 - Grow Mon Grow",
     "duration_seconds": 1259.593,
@@ -17,6 +353,54 @@
         "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E14 - 014 - Grow Mon Grow.srt",
         "sha256": "c270a59c519a2212056f7f91835cd9aa3b365b8cc9456e6f06d53e42a47674b5"
       }
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E15 - 015 - Snakes Trains and Digimon",
+    "duration_seconds": 1264.64,
+    "status": "unreviewed",
+    "sha256": "03a08797dac050f3892473eae86b466c74779ab9b105398a40d25973baaa8ee2",
+    "source": "264268674:1798439480.3223367",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E15 - 015 - Snakes Trains and Digimon.ass.xz",
+        "sha256": "44be2c7c7cd746ac320857afd7164e45b684f37a7d19fdb54730b1c6ee743f62",
+        "uncompressed_sha256": "d0ec4695a0f19a6b77afaf7985ecc5dbd42254ca09369dcf1a2b77d1c0cc45de"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E15 - 015 - Snakes Trains and Digimon.srt",
+        "sha256": "d293cda21d460e72634352729f9753e58eeab260bfcddfaeb16796522a2df42f"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E15 - 015 - Snakes Trains and Digimon.review.json",
+      "sha256": "f19d0d17400b30361153fa63ea91c4bb65d5fb0e1a98193b2c4c7fde79aac12d"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E16 - 016 - Back to Nature Back to Battle",
+    "duration_seconds": 1280.03,
+    "status": "unreviewed",
+    "sha256": "58b856871fc23417cf66371212c99b9345301074a4d4d7f120cbf20ba462103f",
+    "source": "229965467:1798439753.753718",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E16 - 016 - Back to Nature Back to Battle.ass.xz",
+        "sha256": "e97d52cd7a0fae06c7692cdea2bfaaad02905d3c2bb6b83cc1907210c3ef9fe4",
+        "uncompressed_sha256": "fd6617f4cda4b08b408f5ff0571c10ba70100047e0cda6089e23b728c55e1c2c"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E16 - 016 - Back to Nature Back to Battle.srt",
+        "sha256": "dd547bec47b4ac0f8ddfc898f9f2c8fcf8da06e815e263c2a28d08042d2312ef"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E16 - 016 - Back to Nature Back to Battle.review.json",
+      "sha256": "2e3864ddaf322ff6c3e196b9927a5e060ca5edde310f4539c48e9cc7401b54e8"
     }
   },
   {
@@ -57,6 +441,30 @@
         "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E18 - 018 - Digital Beauty.srt",
         "sha256": "4e961deb7f9bc110baec0d0e02e100b292fd1729bdc1548e5a7bbf0fbfec59c2"
       }
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E19 - 019 - Impmons Last Stand",
+    "duration_seconds": 1265.641,
+    "status": "unreviewed",
+    "sha256": "56597c2ce139b3a18574e9047f2f544934cc0a162a33937c8cda74ed13fbc846",
+    "source": "243841059:1798440232.073634",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E19 - 019 - Impmons Last Stand.ass.xz",
+        "sha256": "b065c8a2296da32e3627af736ba32a64e5bc61df7c9a24007cbceec5a75fa701",
+        "uncompressed_sha256": "bc30c90d9c6493a5eaa5d66e87b5904d49236119083ac19e2465e0786ddc2bb0"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E19 - 019 - Impmons Last Stand.srt",
+        "sha256": "fa3967d33611e548dd246e288675793c9a14b8f99ca67f18b71a642617cd7018"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E19 - 019 - Impmons Last Stand.review.json",
+      "sha256": "3aa859c9a56755efbe1d160757c5d4f5cbf0aba957c66a504cab5aca9b57474b"
     }
   },
   {
@@ -417,6 +825,222 @@
         "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E37 - 037 - No Mon is an Island.srt",
         "sha256": "23fcf1a6991686a55189dc24ab6185a9abb9afc334c1b3f6a293e1e5863576b0"
       }
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E38 - 038 - Azulongmon Explains it All",
+    "duration_seconds": 1252.628,
+    "status": "unreviewed",
+    "sha256": "9d536a0a0a9a63b90db2d776d3ba56c87fd9fdaa9c90b08414d05b03f0fb06ca",
+    "source": "270218652:1798445342.8952007",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E38 - 038 - Azulongmon Explains it All.ass.xz",
+        "sha256": "3eeb8d9c03d101bb8df3febde4efbd5ef74ac1087855c18f3d22a22d24f124ff",
+        "uncompressed_sha256": "88bf55a350455814ffcd820fb8bf24e65530a37befa34d275b8a021a7a173fc3"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E38 - 038 - Azulongmon Explains it All.srt",
+        "sha256": "e6042d9317da8ace1afc821f1a42e9db0a5087db7dedef7da6cadfe8d70d1811"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E38 - 038 - Azulongmon Explains it All.review.json",
+      "sha256": "85d80a111be65c39ba79c3594540afb5ba0622b65661d26acf59f2ba1ecf0c2d"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E39 - 039 - Song of Sakuyamon",
+    "duration_seconds": 1250.501,
+    "status": "unreviewed",
+    "sha256": "d793a162e4f9ee2e955940d741d2e15c921de71cd29c2b00960535fb30a19f4f",
+    "source": "255325971:1798445505.1164453",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E39 - 039 - Song of Sakuyamon.ass.xz",
+        "sha256": "03bcf025307358bc316dd7fa3ac616d91312b4958d25a43abee230af3bfc8fa2",
+        "uncompressed_sha256": "b928c1f4116f30e254724d5004d9f34f7e80d96510f2b7f3f8f5132a3e0a6acc"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E39 - 039 - Song of Sakuyamon.srt",
+        "sha256": "1dfac799e9735ce051f0342407b472751207f05851f1f0aa00bc3f5e9a398ebe"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E39 - 039 - Song of Sakuyamon.review.json",
+      "sha256": "dd60cc49f90720fe994eef110abe8e1c3e748bf4583001a0d5225ea82ce7dd09"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E40 - 040 - Janyus Ark",
+    "duration_seconds": 1225.643,
+    "status": "unreviewed",
+    "sha256": "3845490594e74e550fe6b68f18b2122ccba62ce776d33f232c92048b55f0a12d",
+    "source": "258309994:1798445642.3301144",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E40 - 040 - Janyus Ark.ass.xz",
+        "sha256": "8fce3def8a8a2e63e45d40e01cca564bcde4e691beaf1ffbc856831af6444386",
+        "uncompressed_sha256": "a86f705836a099a55129488eb777f6bc4275eb6cd80d2f963505056040ccf63d"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E40 - 040 - Janyus Ark.srt",
+        "sha256": "e94e69dc85dbacca3dd13b1c025e5b16c9a6e16b06c5ee273a191b4a252ebc9d"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E40 - 040 - Janyus Ark.review.json",
+      "sha256": "d1821d6010154a653b73cf4a786489d53f6f351b968935b2bc3940a9882e3b20"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E41 - 041 - Homeward Bound",
+    "duration_seconds": 1257.633,
+    "status": "unreviewed",
+    "sha256": "be51510452ee04492c8408c849d0ee13513e2c90ceaf41863ffd458f101ba5f8",
+    "source": "260215737:1798446000.8800237",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E41 - 041 - Homeward Bound.ass.xz",
+        "sha256": "0b6ea9d8959353d9a0409cc03daf694c98041b6b7740216d8583f1685e1703a5",
+        "uncompressed_sha256": "7542012c6e8a2d98bc4d2982c4dc2a7c536bd2ee68a154938cb4b3b8f2fdb5e5"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E41 - 041 - Homeward Bound.srt",
+        "sha256": "22c130e1d1920f04370c4d62887375f6c8ff68a0273898cc77a9b38526554d6d"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E41 - 041 - Homeward Bound.review.json",
+      "sha256": "ddb377713d0da89676dd4fadbf452d3adefbb1d2050f260f7ab361b852c38c40"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E42 - 042 - Reunion",
+    "duration_seconds": 1227.519,
+    "status": "unreviewed",
+    "sha256": "0474bddbd1efcf8c6ec2948837659bbebe6234310761d56fdecb855489a4e009",
+    "source": "176528323:1798447401.4362597",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E42 - 042 - Reunion.ass.xz",
+        "sha256": "5ec69e2f269b3f809f25c4f1d5040edd753d14cc669c30abb043e171cb177e6a",
+        "uncompressed_sha256": "369636a27f5aef0b302584a68aff1ca5aa6f13ba45a5aed7316ebfe3379b3caa"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E42 - 042 - Reunion.srt",
+        "sha256": "61164fc7a00327295e4c0fbba2f7c739bcd0008deffdb3e887299b6582630918"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E42 - 042 - Reunion.review.json",
+      "sha256": "654994159094d4c19193ed20497462ba3fbb89a67f30d1aed4297702117d244c"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E43 - 043 - Beelzemons Big Day",
+    "duration_seconds": 1266.934,
+    "status": "unreviewed",
+    "sha256": "67b8c4b5c7fd201749c40c2ca97b28de9e96f676fa5cf618d53945a48659fce9",
+    "source": "221527638:1798447554.341672",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E43 - 043 - Beelzemons Big Day.ass.xz",
+        "sha256": "d36ba41c3aa309e351a3693f21d70dc77a34bfc516d829241fad1fe73f45c04e",
+        "uncompressed_sha256": "1e52b9ad128399183ec929463da75ca840320ee3ae0b45eb639d30cff5d13168"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E43 - 043 - Beelzemons Big Day.srt",
+        "sha256": "a4208fba7416a36a43bf53074178470a12a38966c6badb1706aef1ad6c7820da"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E43 - 043 - Beelzemons Big Day.review.json",
+      "sha256": "b17ba7eb1af467df4acdac84121259aa9f16304fea6f305a3131c992b0a598c5"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E44 - 044 - The Messenger",
+    "duration_seconds": 1277.903,
+    "status": "unreviewed",
+    "sha256": "534bc07daf31dc08a4917a27b48f0a3b6b9fa5abc08901cb8ad0616a0804b083",
+    "source": "251135214:1798447715.0949514",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E44 - 044 - The Messenger.ass.xz",
+        "sha256": "a2f675e17fe01191233cf5da3dc971f71797b1bb231ac061f9746cd2b11ee6fc",
+        "uncompressed_sha256": "e9906bab918ce708d8e01133a090761f291e733e26ac24215d6bc70ab98aa134"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E44 - 044 - The Messenger.srt",
+        "sha256": "b55fb4f7edb82de8de6459859d4ae3b34c3a1ec9eea0cfc7de02c5dfa3e2a934"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E44 - 044 - The Messenger.review.json",
+      "sha256": "87f5065f7d92741d7226f156b6d162cff7f0c7cd8457ebec408e15d101493c7e"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E45 - 045 - The D-Reapers Disguise",
+    "duration_seconds": 1277.444,
+    "status": "unreviewed",
+    "sha256": "3a76c4bc10badbb2782f1fc7619e8c7279da116a13d9a96affdd76c5e71349d8",
+    "source": "277035445:1798447862.8284512",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E45 - 045 - The D-Reapers Disguise.ass.xz",
+        "sha256": "5970bbc81947168ac20cf3b63dea20ff9220d38f70c3b5196552b19ca0a89cdf",
+        "uncompressed_sha256": "06f6152aaef09b5bdecd6a373b3b7f08f1fecf030031200ea7f20984c725710a"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E45 - 045 - The D-Reapers Disguise.srt",
+        "sha256": "41821f96f8df84d78807ebbdf7228048d0ab47dc9d4e60f3c655d0f7358de15b"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E45 - 045 - The D-Reapers Disguise.review.json",
+      "sha256": "68571a094cebdf030b9d217fe948b70c0eb7029e6bf4a270eeebf98ff120ed69"
+    }
+  },
+  {
+    "show": "Digimon Tamers (2001) {tvdb-277575}",
+    "season": "Season 01",
+    "episode_title": "Digimon Tamers (2001) - S01E46 - 046 - When is a Mon Justimon",
+    "duration_seconds": 1278.279,
+    "status": "unreviewed",
+    "sha256": "2495269826fd0dc6ff45c01c8b6af7f4b09ffd10627431b27aa3603df4d3f4e5",
+    "source": "291042747:1798448028.5936458",
+    "files": {
+      "ass": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E46 - 046 - When is a Mon Justimon.ass.xz",
+        "sha256": "270c59fc8d41f0f99d0e6398586238b4117d632cf57c4309095ced795840ab5c",
+        "uncompressed_sha256": "967c19e2d4ff6d38e30223e91ff910f5c191903953d9a8b396f28771eb4eeab3"
+      },
+      "srt": {
+        "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E46 - 046 - When is a Mon Justimon.srt",
+        "sha256": "403289aacac5f7352196c8fba224b7f0ccc3962ca4fdf7579a397f08e121040b"
+      }
+    },
+    "review": {
+      "path": "subtitles/Digimon Tamers (2001) {tvdb-277575}/Season 01/Digimon Tamers (2001) - S01E46 - 046 - When is a Mon Justimon.review.json",
+      "sha256": "e2bc54305763c16c9223494baac71caaf95d6b983941f4ea010205234b8082f9"
     }
   },
   {
