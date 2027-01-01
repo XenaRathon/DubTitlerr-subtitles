@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2027-01-01: **2021 episodes across 46 shows**, 1 of 2021 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -42,9 +42,9 @@ Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially 
 | Digimon Digital Monsters (1999) | 103 |
 | Sword Art Online (2012) | 98 |
 | Is It Wrong to Try to Pick Up Girls in a Dungeon (2015) | 77 |
-| Fullmetal Alchemist (2003) | 60 |
+| Attack on Titan (2013) | 72 |
+| Fullmetal Alchemist (2003) | 62 |
 | Digimon Tamers (2001) | 52 |
-| Attack on Titan (2013) | 50 |
 | SPY x FAMILY (2022) | 45 |
 | The World God Only Knows (2010) | 40 |
 | Kaguya-sama Love Is War (2019) | 37 |
@@ -52,6 +52,7 @@ Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially 
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
 | KonoSuba God's Blessing on This Wonderful World! (2016) | 33 |
 | Trigun (1998) | 27 |
+| Cowboy Bebop (1998) | 26 |
 | Campfire Cooking in Another World with My Absurd Skill (2023) | 24 |
 | JUJUTSU KAISEN (2020) | 24 |
 | Delicious in Dungeon (2024) | 23 |
@@ -65,6 +66,7 @@ Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially 
 | And You Thought There Is Never a Girl Online (2016) | 12 |
 | Chainsaw Man (2022) | 12 |
 | Chillin' in Another World With Level 2 Super Cheat Powers (2024) | 12 |
+| DAN DA DAN (2024) | 12 |
 | Hensuki Are you willing to fall in love with a pervert, as long as she's a cutie (2019) | 12 |
 | I Parry Everything (2024) | 12 |
 | I'm in Love With the Villainess (2023) | 12 |
@@ -77,7 +79,7 @@ Last updated 2026-12-31: **1962 episodes across 44 shows**, 1 of 1962 partially 
 | Yamada's First Time B Gata H Kei (2010) | 12 |
 | #I'm Looking for Zombie (2026) | 10 |
 | Combatants Will Be Dispatched! (2021) | 8 |
-| Cowboy Bebop (1998) | 6 |
+| Darker Than Black (2007) | 3 |
 | Arcane (2021) | 1 |
 | BEASTARS (2019) | 1 |
 <!-- shows-table:end -->
