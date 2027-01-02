@@ -32,7 +32,7 @@ as a draft.
 ## What's here
 
 <!-- shows-table:start -->
-Last updated 2027-01-01: **2021 episodes across 46 shows**, 1 of 2021 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
+Last updated 2027-01-02: **2105 episodes across 49 shows**, 1 of 2105 partially reviewed. Episodes and shows are added automatically as DubTitlerr finishes them, and this table is rebuilt from `manifest/` with each update. `manifest/` has the full per-episode list.
 
 | Show | Episodes |
 | --- | ---: |
@@ -41,16 +41,18 @@ Last updated 2027-01-01: **2021 episodes across 46 shows**, 1 of 2021 partially 
 | JoJo's Bizarre Adventure (2012) | 197 |
 | Digimon Digital Monsters (1999) | 103 |
 | Sword Art Online (2012) | 98 |
+| Attack on Titan (2013) | 86 |
 | Is It Wrong to Try to Pick Up Girls in a Dungeon (2015) | 77 |
-| Attack on Titan (2013) | 72 |
 | Fullmetal Alchemist (2003) | 62 |
 | Digimon Tamers (2001) | 52 |
 | SPY x FAMILY (2022) | 45 |
 | The World God Only Knows (2010) | 40 |
+| Death Note (2006) | 37 |
 | Kaguya-sama Love Is War (2019) | 37 |
 | The Devil Is a Part-Timer! (2013) | 37 |
 | Reborn as a Vending Machine, I Now Wander the Dungeon (2023) | 36 |
 | KonoSuba God's Blessing on This Wonderful World! (2016) | 33 |
+| Demon Slayer Kimetsu no Yaiba (2019) | 30 |
 | Trigun (1998) | 27 |
 | Cowboy Bebop (1998) | 26 |
 | Campfire Cooking in Another World with My Absurd Skill (2023) | 24 |
@@ -79,9 +81,10 @@ Last updated 2027-01-01: **2021 episodes across 46 shows**, 1 of 2021 partially 
 | Yamada's First Time B Gata H Kei (2010) | 12 |
 | #I'm Looking for Zombie (2026) | 10 |
 | Combatants Will Be Dispatched! (2021) | 8 |
-| Darker Than Black (2007) | 3 |
+| Darker Than Black (2007) | 5 |
 | Arcane (2021) | 1 |
 | BEASTARS (2019) | 1 |
+| Demon Lord 2099 (2024) | 1 |
 <!-- shows-table:end -->
 
 Community-contributed episodes are included (unreviewed, like the rest); their `.ass` files are stored as `.ass.xz` — unpack one with `xz -dk "Episode.ass.xz"` or `xz -dc "Episode.ass.xz" > "Episode.ass"`.
